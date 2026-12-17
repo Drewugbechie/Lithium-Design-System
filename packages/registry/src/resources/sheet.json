@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "sheet",
+  "kind": "component",
+  "title": "Sheet",
+  "category": "Overlays",
+  "summary": "A side panel for creation flows, with an illustration and grouped choices.",
+  "status": "experimental",
+  "access": "free",
+  "discovery": {
+    "intents": [
+      "create something with several choices"
+    ],
+    "useFor": [
+      "create workspace",
+      "filters"
+    ],
+    "avoidFor": [
+      "quick confirmations (use Dialog)"
+    ],
+    "keywords": [
+      "drawer",
+      "side panel",
+      "sheet"
+    ]
+  },
+  "composition": {},
+  "relations": [
+    {
+      "type": "alternative-to",
+      "target": "dialog"
+    }
+  ],
+  "accessibility": {
+    "requirements": [
+      "Same focus rules as Dialog."
+    ]
+  },
+  "guidance": {
+    "design": [
+      "20 px radius, sheet shadow."
+    ],
+    "implementation": [
+      "Keep Done in the header."
+    ],
+    "commonMistakes": [
+      "Nesting sheets."
+    ]
+  },
+  "exampleIds": []
+}

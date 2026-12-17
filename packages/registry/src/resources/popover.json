@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "id": "popover",
+  "kind": "component",
+  "title": "Popover",
+  "category": "Overlays",
+  "summary": "A small panel with a title, text and a link, opened on click.",
+  "status": "experimental",
+  "access": "free",
+  "discovery": {
+    "intents": [
+      "explain a metric"
+    ],
+    "useFor": [
+      "help text with links"
+    ],
+    "avoidFor": [
+      "one-line labels (use Tooltip)"
+    ],
+    "keywords": [
+      "popover",
+      "info",
+      "help"
+    ]
+  },
+  "composition": {},
+  "relations": [
+    {
+      "type": "alternative-to",
+      "target": "tooltip"
+    }
+  ],
+  "accessibility": {
+    "requirements": [
+      "Opened by a button with aria-expanded; focus moves into it."
+    ]
+  },
+  "guidance": {
+    "design": [
+      "Overlay shadow, 280 px wide."
+    ],
+    "implementation": [
+      "Close on Esc and outside click."
+    ],
+    "commonMistakes": [
+      "Opening on hover."
+    ]
+  },
+  "exampleIds": []
+}

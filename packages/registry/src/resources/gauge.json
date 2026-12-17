@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "gauge",
+  "kind": "component",
+  "title": "Gauge",
+  "category": "Charts",
+  "summary": "A half-circle score from 0 to 100, as a gradient arc or ticks, with an insight row.",
+  "status": "experimental",
+  "access": "free",
+  "discovery": {
+    "intents": [
+      "show a score against a scale"
+    ],
+    "useFor": [
+      "satisfaction scores"
+    ],
+    "avoidFor": [
+      "trends"
+    ],
+    "keywords": [
+      "gauge",
+      "score",
+      "meter",
+      "speedometer"
+    ]
+  },
+  "composition": {},
+  "relations": [],
+  "accessibility": {
+    "requirements": [
+      "Score and scale are text; the arc is decorative."
+    ]
+  },
+  "guidance": {
+    "design": [
+      "Arc variant uses the gauge gradient, tick variant fills 36 ticks."
+    ],
+    "implementation": [
+      "Pair with one sentence of insight."
+    ],
+    "commonMistakes": [
+      "Scores with no scale."
+    ]
+  },
+  "exampleIds": []
+}

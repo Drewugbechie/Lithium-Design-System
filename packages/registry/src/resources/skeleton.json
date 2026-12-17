@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "skeleton",
+  "kind": "component",
+  "title": "Skeleton",
+  "category": "Loading and states",
+  "summary": "A placeholder that mirrors content shape while it loads.",
+  "status": "beta",
+  "access": "free",
+  "discovery": {
+    "intents": [
+      "show page structure while loading"
+    ],
+    "useFor": [
+      "tables",
+      "cards",
+      "lists"
+    ],
+    "avoidFor": [
+      "actions in progress (use Spinner)"
+    ],
+    "keywords": [
+      "placeholder",
+      "shimmer",
+      "loading"
+    ]
+  },
+  "composition": {},
+  "relations": [
+    {
+      "type": "alternative-to",
+      "target": "spinner"
+    }
+  ],
+  "accessibility": {
+    "requirements": [
+      "Skeletons are hidden from assistive technology; mark the region with aria-busy."
+    ]
+  },
+  "guidance": {
+    "design": [
+      "Match the real layout. Show only after 300 ms."
+    ],
+    "implementation": [
+      "Use text, block and circle shapes."
+    ],
+    "commonMistakes": [
+      "Skeletons that do not match the loaded layout."
+    ]
+  },
+  "exampleIds": [
+    "skeleton-row"
+  ]
+}

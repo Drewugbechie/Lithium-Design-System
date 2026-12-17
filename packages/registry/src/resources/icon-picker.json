@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "id": "icon-picker",
+  "kind": "component",
+  "title": "Icon picker",
+  "category": "Selection",
+  "summary": "A grid of filled glyph tiles inside a sunken group.",
+  "status": "experimental",
+  "access": "free",
+  "discovery": {
+    "intents": [
+      "choose an icon for an item"
+    ],
+    "useFor": [
+      "workspaces",
+      "folders"
+    ],
+    "avoidFor": [
+      "choosing content images"
+    ],
+    "keywords": [
+      "icon grid",
+      "emoji",
+      "glyph"
+    ]
+  },
+  "composition": {},
+  "relations": [],
+  "accessibility": {
+    "requirements": [
+      "Each tile is a button with aria-pressed and a name."
+    ],
+    "keyboard": [
+      "Arrow keys move between tiles."
+    ]
+  },
+  "guidance": {
+    "design": [
+      "44 px targets, blue 100 for selected."
+    ],
+    "implementation": [
+      "Grid of eight."
+    ],
+    "commonMistakes": [
+      "Unlabelled icons."
+    ]
+  },
+  "exampleIds": []
+}

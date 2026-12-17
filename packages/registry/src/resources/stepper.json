@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "stepper",
+  "kind": "component",
+  "title": "Stepper",
+  "category": "Navigation",
+  "summary": "Numbered steps with done, current and upcoming states.",
+  "status": "experimental",
+  "access": "free",
+  "discovery": {
+    "intents": [
+      "show progress through a multi-step flow"
+    ],
+    "useFor": [
+      "campaign setup",
+      "onboarding"
+    ],
+    "avoidFor": [
+      "more than six steps"
+    ],
+    "keywords": [
+      "steps",
+      "wizard",
+      "progress"
+    ]
+  },
+  "composition": {},
+  "relations": [],
+  "accessibility": {
+    "requirements": [
+      "An ordered list with aria-current=\"step\"."
+    ]
+  },
+  "guidance": {
+    "design": [
+      "Done steps stay clickable, future steps do not."
+    ],
+    "implementation": [
+      "Three to six steps."
+    ],
+    "commonMistakes": [
+      "Letting people skip required steps."
+    ]
+  },
+  "exampleIds": []
+}

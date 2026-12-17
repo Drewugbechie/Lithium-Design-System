@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "page-header",
+  "kind": "pattern",
+  "title": "Page header",
+  "category": "Navigation",
+  "summary": "Page icon and title with actions, plus a filter bar row.",
+  "status": "experimental",
+  "access": "free",
+  "discovery": {
+    "intents": [
+      "title a page and hold its actions"
+    ],
+    "useFor": [
+      "dashboards",
+      "list pages"
+    ],
+    "avoidFor": [
+      "dialogs"
+    ],
+    "keywords": [
+      "header",
+      "toolbar",
+      "title"
+    ]
+  },
+  "composition": {},
+  "relations": [
+    {
+      "type": "composes",
+      "target": "button"
+    },
+    {
+      "type": "composes",
+      "target": "segmented-control"
+    }
+  ],
+  "accessibility": {
+    "requirements": [
+      "Page title is the h1."
+    ]
+  },
+  "guidance": {
+    "design": [
+      "One primary action on the right."
+    ],
+    "implementation": [
+      "Filters go in the second row."
+    ],
+    "commonMistakes": [
+      "Several primary actions."
+    ]
+  },
+  "exampleIds": []
+}

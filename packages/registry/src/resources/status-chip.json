@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "id": "status-chip",
+  "kind": "component",
+  "title": "Status chip",
+  "category": "Status and feedback",
+  "summary": "A labelled status with an icon. Outline for lists, solid for the one status that matters, soft for system and connection state.",
+  "status": "beta",
+  "access": "free",
+  "discovery": {
+    "intents": [
+      "show the status of a job, payment or sync",
+      "show connection state"
+    ],
+    "useFor": [
+      "table status cells",
+      "record headers",
+      "integration state"
+    ],
+    "avoidFor": [
+      "counts (use Badge)",
+      "filters (use Filter chip)"
+    ],
+    "keywords": [
+      "status",
+      "pill",
+      "tag",
+      "state",
+      "success",
+      "failure",
+      "connected"
+    ]
+  },
+  "composition": {},
+  "relations": [
+    {
+      "type": "alternative-to",
+      "target": "badge"
+    },
+    {
+      "type": "recommended-with",
+      "target": "data-table"
+    }
+  ],
+  "accessibility": {
+    "requirements": [
+      "Always pair the icon with a word.",
+      "The icon is decorative and hidden from screen readers."
+    ]
+  },
+  "guidance": {
+    "design": [
+      "Outline for lists and tables, solid for one status per view, soft for background systems.",
+      "Use the 24 px size in dense rows."
+    ],
+    "implementation": [
+      "Pass busy for work in progress; it swaps the icon for a spinner."
+    ],
+    "commonMistakes": [
+      "Using colour alone without a label.",
+      "Using several solid chips side by side."
+    ]
+  },
+  "exampleIds": [
+    "status-chip-outline-solid",
+    "status-chip-soft"
+  ]
+}

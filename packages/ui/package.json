@@ -8,14 +8,26 @@
     "typecheck": "tsc --noEmit"
   },
   "peerDependencies": {
-    "react": "^19.0.0"
+    "@lithium/tokens": "*",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
   },
   "exports": {
     ".": {
       "types": "./dist/index.d.ts",
       "import": "./dist/index.js"
     },
-    "./styles.css": "./dist/styles.css"
+    "./styles.css": "./dist/styles.css",
+    "./examples": {
+      "types": "./examples/index.ts",
+      "import": "./examples/index.ts"
+    }
   },
-  "files": ["dist"]
+  "files": [
+    "dist"
+  ],
+  "description": "Lithium UI React components and styles.",
+  "sideEffects": [
+    "*.css"
+  ]
 }

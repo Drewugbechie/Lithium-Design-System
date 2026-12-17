@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "input-chip",
+  "kind": "component",
+  "title": "Input chip",
+  "category": "Selection",
+  "summary": "A picked value with an avatar and a remove button.",
+  "status": "experimental",
+  "access": "free",
+  "discovery": {
+    "intents": [
+      "show a selected value that can be removed"
+    ],
+    "useFor": [
+      "picked creators",
+      "tags in a combobox"
+    ],
+    "avoidFor": [
+      "status (use Status chip)"
+    ],
+    "keywords": [
+      "token",
+      "tag",
+      "removable"
+    ]
+  },
+  "composition": {},
+  "relations": [],
+  "accessibility": {
+    "requirements": [
+      "The remove button is labelled with the value name."
+    ]
+  },
+  "guidance": {
+    "design": [
+      "32 px tall with a 24 px avatar."
+    ],
+    "implementation": [
+      "Removing returns focus to the input."
+    ],
+    "commonMistakes": [
+      "Unlabelled remove buttons."
+    ]
+  },
+  "exampleIds": []
+}

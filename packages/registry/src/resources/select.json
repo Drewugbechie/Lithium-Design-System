@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "id": "select",
+  "kind": "component",
+  "title": "Select",
+  "category": "Forms",
+  "summary": "Picks one option from a list in a popover.",
+  "status": "experimental",
+  "access": "free",
+  "discovery": {
+    "intents": [
+      "choose one option from many"
+    ],
+    "useFor": [
+      "status pickers",
+      "product pickers"
+    ],
+    "avoidFor": [
+      "two to four options (use Segmented control)"
+    ],
+    "keywords": [
+      "dropdown",
+      "picker",
+      "listbox"
+    ]
+  },
+  "composition": {},
+  "relations": [],
+  "accessibility": {
+    "requirements": [
+      "Follows the WAI-ARIA select-only combobox pattern."
+    ],
+    "keyboard": [
+      "Arrow keys move, Enter selects, Esc closes."
+    ]
+  },
+  "guidance": {
+    "design": [
+      "40 px trigger with a chevron."
+    ],
+    "implementation": [
+      "Prefer a native select on mobile."
+    ],
+    "commonMistakes": [
+      "Hiding the current value."
+    ]
+  },
+  "exampleIds": []
+}

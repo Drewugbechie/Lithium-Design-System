@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "selection-card",
+  "kind": "component",
+  "title": "Selection card",
+  "category": "Selection",
+  "summary": "Large radio cards with a title, description and price.",
+  "status": "experimental",
+  "access": "free",
+  "discovery": {
+    "intents": [
+      "choose a plan or model"
+    ],
+    "useFor": [
+      "payment models",
+      "pricing tiers"
+    ],
+    "avoidFor": [
+      "simple short choices"
+    ],
+    "keywords": [
+      "radio card",
+      "plan picker",
+      "option card"
+    ]
+  },
+  "composition": {},
+  "relations": [
+    {
+      "type": "alternative-to",
+      "target": "radio-group"
+    }
+  ],
+  "accessibility": {
+    "requirements": [
+      "Native radio input inside each card; the whole card is the label."
+    ]
+  },
+  "guidance": {
+    "design": [
+      "Selected card has a 2 px brand border and blue 50 fill."
+    ],
+    "implementation": [
+      "Keep three or fewer cards per row."
+    ],
+    "commonMistakes": [
+      "Making only the radio dot clickable."
+    ]
+  },
+  "exampleIds": []
+}

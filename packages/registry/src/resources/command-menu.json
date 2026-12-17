@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "id": "command-menu",
+  "kind": "component",
+  "title": "Command menu",
+  "category": "Navigation",
+  "summary": "A Cmd+K search for pages and actions with grouped results and shortcuts.",
+  "status": "experimental",
+  "access": "free",
+  "discovery": {
+    "intents": [
+      "jump to anything by typing"
+    ],
+    "useFor": [
+      "power users",
+      "large apps"
+    ],
+    "avoidFor": [
+      "the only way to reach a page"
+    ],
+    "keywords": [
+      "cmdk",
+      "command palette",
+      "search",
+      "shortcut"
+    ]
+  },
+  "composition": {},
+  "relations": [],
+  "accessibility": {
+    "requirements": [
+      "A dialog with a combobox and listbox."
+    ],
+    "keyboard": [
+      "Up and Down move, Enter opens, Esc closes."
+    ]
+  },
+  "guidance": {
+    "design": [
+      "Group results, show shortcuts on the right."
+    ],
+    "implementation": [
+      "Open with Cmd or Ctrl and K."
+    ],
+    "commonMistakes": [
+      "Results with no grouping."
+    ]
+  },
+  "exampleIds": []
+}

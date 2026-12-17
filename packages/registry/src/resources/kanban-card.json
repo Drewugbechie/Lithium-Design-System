@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "kanban-card",
+  "kind": "pattern",
+  "title": "Work card",
+  "category": "Data display",
+  "summary": "A board card with an icon, title, ID, a sunken meta block and activity counts.",
+  "status": "experimental",
+  "access": "free",
+  "discovery": {
+    "intents": [
+      "show a work item on a board"
+    ],
+    "useFor": [
+      "engineering boards",
+      "content pipelines"
+    ],
+    "avoidFor": [
+      "tables of records"
+    ],
+    "keywords": [
+      "kanban",
+      "board",
+      "task",
+      "ticket"
+    ]
+  },
+  "composition": {},
+  "relations": [],
+  "accessibility": {
+    "requirements": [
+      "The title is a heading or link."
+    ]
+  },
+  "guidance": {
+    "design": [
+      "Meta rows in a sunken block."
+    ],
+    "implementation": [
+      "Keep to three meta rows."
+    ],
+    "commonMistakes": [
+      "Overloading cards with fields."
+    ]
+  },
+  "exampleIds": []
+}

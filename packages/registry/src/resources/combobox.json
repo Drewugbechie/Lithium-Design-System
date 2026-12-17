@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "combobox",
+  "kind": "component",
+  "title": "Combobox",
+  "category": "Forms",
+  "summary": "Searchable multi-select with removable chips and counts.",
+  "status": "experimental",
+  "access": "free",
+  "discovery": {
+    "intents": [
+      "pick several values from a long list"
+    ],
+    "useFor": [
+      "niches, tags, creators"
+    ],
+    "avoidFor": [
+      "short lists (use Checkbox group)"
+    ],
+    "keywords": [
+      "multi select",
+      "autocomplete",
+      "typeahead",
+      "tags"
+    ]
+  },
+  "composition": {},
+  "relations": [
+    {
+      "type": "composes",
+      "target": "input-chip"
+    }
+  ],
+  "accessibility": {
+    "requirements": [
+      "Follows the WAI-ARIA combobox pattern with a listbox.",
+      "Selected values are removable chips with labels."
+    ],
+    "keyboard": [
+      "Arrow keys move, Enter toggles, Backspace removes the last chip."
+    ]
+  },
+  "guidance": {
+    "design": [
+      "Show counts next to options."
+    ],
+    "implementation": [
+      "Filter as the user types."
+    ],
+    "commonMistakes": [
+      "Dropping the typed text after a selection."
+    ]
+  },
+  "exampleIds": []
+}

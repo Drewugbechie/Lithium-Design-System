@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "tooltip",
+  "kind": "component",
+  "title": "Tooltip",
+  "category": "Overlays",
+  "summary": "A dark one-line label with optional shortcut, on hover and focus.",
+  "status": "experimental",
+  "access": "free",
+  "discovery": {
+    "intents": [
+      "label an icon button"
+    ],
+    "useFor": [
+      "icon buttons",
+      "truncated text"
+    ],
+    "avoidFor": [
+      "anything with a link (use Popover)"
+    ],
+    "keywords": [
+      "tooltip",
+      "hint",
+      "label"
+    ]
+  },
+  "composition": {},
+  "relations": [
+    {
+      "type": "recommended-with",
+      "target": "icon-button"
+    }
+  ],
+  "accessibility": {
+    "requirements": [
+      "Shown on focus as well as hover; linked with aria-describedby."
+    ]
+  },
+  "guidance": {
+    "design": [
+      "Ink background, 7 px radius, 12 px text."
+    ],
+    "implementation": [
+      "Delay 300 ms on hover."
+    ],
+    "commonMistakes": [
+      "Putting essential information only in a tooltip."
+    ]
+  },
+  "exampleIds": []
+}

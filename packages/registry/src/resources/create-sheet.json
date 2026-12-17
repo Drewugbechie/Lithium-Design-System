@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "id": "create-sheet",
+  "kind": "pattern",
+  "title": "Create sheet",
+  "category": "Overlays",
+  "summary": "A full creation flow: stacked card illustration, name field, icon picker and theme picker.",
+  "status": "experimental",
+  "access": "free",
+  "discovery": {
+    "intents": [
+      "create a workspace or collection"
+    ],
+    "useFor": [
+      "workspaces",
+      "projects"
+    ],
+    "avoidFor": [
+      "editing existing items"
+    ],
+    "keywords": [
+      "create",
+      "new",
+      "wizard"
+    ]
+  },
+  "composition": {},
+  "relations": [
+    {
+      "type": "composes",
+      "target": "sheet"
+    },
+    {
+      "type": "composes",
+      "target": "icon-picker"
+    },
+    {
+      "type": "composes",
+      "target": "theme-picker"
+    }
+  ],
+  "accessibility": {
+    "requirements": [
+      "Same focus rules as Sheet."
+    ]
+  },
+  "guidance": {
+    "design": [
+      "One sunken group per choice."
+    ],
+    "implementation": [
+      "Done stays disabled until a name is entered."
+    ],
+    "commonMistakes": [
+      "Too many required choices."
+    ]
+  },
+  "exampleIds": []
+}

@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "id": "date-picker",
+  "kind": "component",
+  "title": "Date range picker",
+  "category": "Forms",
+  "summary": "A field that opens a calendar for a single date or range.",
+  "status": "experimental",
+  "access": "free",
+  "discovery": {
+    "intents": [
+      "pick a date or date range"
+    ],
+    "useFor": [
+      "posting windows",
+      "report ranges"
+    ],
+    "avoidFor": [
+      "far-past dates like birthdays (use Text field)"
+    ],
+    "keywords": [
+      "calendar",
+      "date",
+      "range"
+    ]
+  },
+  "composition": {},
+  "relations": [],
+  "accessibility": {
+    "requirements": [
+      "The calendar is a grid with labelled day buttons."
+    ],
+    "keyboard": [
+      "Arrow keys move days, Page Up and Down move months."
+    ]
+  },
+  "guidance": {
+    "design": [
+      "Range ends are solid blue, days between are blue 50."
+    ],
+    "implementation": [
+      "Accept typed dates as well as clicks."
+    ],
+    "commonMistakes": [
+      "Forcing calendar clicks for every date."
+    ]
+  },
+  "exampleIds": []
+}

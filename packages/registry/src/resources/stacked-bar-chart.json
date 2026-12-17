@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "id": "stacked-bar-chart",
+  "kind": "component",
+  "title": "Stacked bar chart",
+  "category": "Charts",
+  "summary": "Bars split into two series with a hover tooltip and highlighted column.",
+  "status": "experimental",
+  "access": "free",
+  "discovery": {
+    "intents": [
+      "compare two parts across days"
+    ],
+    "useFor": [
+      "new versus returning orders"
+    ],
+    "avoidFor": [
+      "more than three series"
+    ],
+    "keywords": [
+      "stacked",
+      "bars",
+      "breakdown"
+    ]
+  },
+  "composition": {},
+  "relations": [],
+  "accessibility": {
+    "requirements": [
+      "Tooltip content is reachable by keyboard focus on each bar."
+    ]
+  },
+  "guidance": {
+    "design": [
+      "Highlight the selected day with a tinted column."
+    ],
+    "implementation": [
+      "Show signed changes in the tooltip."
+    ],
+    "commonMistakes": [
+      "Tooltips only on hover."
+    ]
+  },
+  "exampleIds": []
+}

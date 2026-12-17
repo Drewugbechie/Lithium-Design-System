@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "id": "icon-button",
+  "kind": "component",
+  "title": "Icon button",
+  "category": "Actions",
+  "summary": "A button that shows only an icon, always with an accessible name.",
+  "status": "beta",
+  "access": "free",
+  "discovery": {
+    "intents": [
+      "compact action in a toolbar",
+      "refresh data",
+      "page through items"
+    ],
+    "useFor": [
+      "toolbars",
+      "table row actions",
+      "paging controls"
+    ],
+    "avoidFor": [
+      "primary actions (use Button with a label)"
+    ],
+    "keywords": [
+      "icon",
+      "toolbar",
+      "kebab",
+      "more"
+    ]
+  },
+  "composition": {},
+  "relations": [
+    {
+      "type": "alternative-to",
+      "target": "button"
+    },
+    {
+      "type": "recommended-with",
+      "target": "tooltip"
+    }
+  ],
+  "accessibility": {
+    "requirements": [
+      "aria-label is required.",
+      "Pair with a tooltip that repeats the label for sighted users."
+    ],
+    "keyboard": [
+      "Enter and Space activate the button."
+    ]
+  },
+  "guidance": {
+    "design": [
+      "Use outline icons on the 24 grid at 16 to 20 px.",
+      "Round shape for paging and floating controls, square for toolbars."
+    ],
+    "implementation": [
+      "Keep the hit area at least 36 px on desktop and 44 px on touch."
+    ],
+    "commonMistakes": [
+      "Leaving out aria-label.",
+      "Using an icon whose meaning is unclear without a tooltip."
+    ]
+  },
+  "exampleIds": [
+    "icon-button-shapes"
+  ]
+}

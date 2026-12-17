@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "id": "checkbox",
+  "kind": "component",
+  "title": "Checkbox",
+  "category": "Selection",
+  "summary": "A native checkbox with label, description and indeterminate state.",
+  "status": "beta",
+  "access": "free",
+  "discovery": {
+    "intents": [
+      "select several options",
+      "agree to a term"
+    ],
+    "useFor": [
+      "bulk selection",
+      "filters",
+      "settings saved with a form"
+    ],
+    "avoidFor": [
+      "settings that apply immediately (use Switch)"
+    ],
+    "keywords": [
+      "check",
+      "tick",
+      "multi select",
+      "indeterminate"
+    ]
+  },
+  "composition": {},
+  "relations": [
+    {
+      "type": "alternative-to",
+      "target": "switch"
+    }
+  ],
+  "accessibility": {
+    "requirements": [
+      "Uses a native input so it works with forms and assistive technology.",
+      "The label toggles the box."
+    ],
+    "keyboard": [
+      "Space toggles the checkbox."
+    ]
+  },
+  "guidance": {
+    "design": [
+      "Indeterminate means some, not all, children are selected."
+    ],
+    "implementation": [
+      "Use indeterminate only for parent rows."
+    ],
+    "commonMistakes": [
+      "Using a checkbox for an instant setting."
+    ]
+  },
+  "exampleIds": [
+    "checkbox-states"
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "id": "accordion",
+  "kind": "component",
+  "title": "Accordion",
+  "category": "Navigation",
+  "summary": "Expandable rows for FAQs and optional detail.",
+  "status": "experimental",
+  "access": "free",
+  "discovery": {
+    "intents": [
+      "hide optional detail"
+    ],
+    "useFor": [
+      "FAQs",
+      "advanced settings"
+    ],
+    "avoidFor": [
+      "primary content"
+    ],
+    "keywords": [
+      "collapse",
+      "expand",
+      "disclosure",
+      "faq"
+    ]
+  },
+  "composition": {},
+  "relations": [],
+  "accessibility": {
+    "requirements": [
+      "Each header is a button with aria-expanded."
+    ],
+    "keyboard": [
+      "Enter and Space toggle a row."
+    ]
+  },
+  "guidance": {
+    "design": [
+      "One row open by default."
+    ],
+    "implementation": [
+      "Animate height at the base duration."
+    ],
+    "commonMistakes": [
+      "Hiding required information."
+    ]
+  },
+  "exampleIds": []
+}

@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "id": "slider",
+  "kind": "component",
+  "title": "Slider",
+  "category": "Forms",
+  "summary": "Single value and range sliders with a value bubble.",
+  "status": "experimental",
+  "access": "free",
+  "discovery": {
+    "intents": [
+      "pick a value on a scale",
+      "pick a range"
+    ],
+    "useFor": [
+      "follower ranges",
+      "strictness"
+    ],
+    "avoidFor": [
+      "exact numbers (use Number field)"
+    ],
+    "keywords": [
+      "range",
+      "slider",
+      "scale"
+    ]
+  },
+  "composition": {},
+  "relations": [],
+  "accessibility": {
+    "requirements": [
+      "Each thumb is role=\"slider\" with value text."
+    ],
+    "keyboard": [
+      "Arrow keys step, Page Up and Down jump, Home and End go to limits."
+    ]
+  },
+  "guidance": {
+    "design": [
+      "Show the current value next to the label."
+    ],
+    "implementation": [
+      "Use native input type=\"range\" where possible."
+    ],
+    "commonMistakes": [
+      "No visible value."
+    ]
+  },
+  "exampleIds": []
+}

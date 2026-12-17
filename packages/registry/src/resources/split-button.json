@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "id": "split-button",
+  "kind": "component",
+  "title": "Split button",
+  "category": "Actions",
+  "summary": "A floating dark pill with a main action and a menu of related actions.",
+  "status": "experimental",
+  "access": "free",
+  "discovery": {
+    "intents": [
+      "complete a record with options"
+    ],
+    "useFor": [
+      "Mark as fulfilled with alternatives"
+    ],
+    "avoidFor": [
+      "unrelated actions"
+    ],
+    "keywords": [
+      "split",
+      "dropdown button",
+      "floating action"
+    ]
+  },
+  "composition": {},
+  "relations": [
+    {
+      "type": "composes",
+      "target": "menu"
+    }
+  ],
+  "accessibility": {
+    "requirements": [
+      "Two separate buttons; the menu button is labelled."
+    ]
+  },
+  "guidance": {
+    "design": [
+      "Use once per detail view, bottom right."
+    ],
+    "implementation": [
+      "Compose Button and Menu."
+    ],
+    "commonMistakes": [
+      "Hiding the main action inside the menu."
+    ]
+  },
+  "exampleIds": []
+}

@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "banner",
+  "kind": "component",
+  "title": "Banner",
+  "category": "Status and feedback",
+  "summary": "A full-width message above the page header for product-wide news.",
+  "status": "experimental",
+  "access": "free",
+  "discovery": {
+    "intents": [
+      "tell everyone about something global"
+    ],
+    "useFor": [
+      "maintenance",
+      "billing problems"
+    ],
+    "avoidFor": [
+      "page-level problems (use Alert)"
+    ],
+    "keywords": [
+      "announcement",
+      "global",
+      "banner"
+    ]
+  },
+  "composition": {},
+  "relations": [
+    {
+      "type": "alternative-to",
+      "target": "alert"
+    }
+  ],
+  "accessibility": {
+    "requirements": [
+      "role=\"status\" and a labelled dismiss button."
+    ]
+  },
+  "guidance": {
+    "design": [
+      "Ink background, one line."
+    ],
+    "implementation": [
+      "One banner at a time."
+    ],
+    "commonMistakes": [
+      "Using banners for marketing."
+    ]
+  },
+  "exampleIds": []
+}

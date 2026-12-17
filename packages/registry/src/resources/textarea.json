@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "id": "textarea",
+  "kind": "component",
+  "title": "Textarea",
+  "category": "Forms",
+  "summary": "A labelled multi-line input with an optional live character counter.",
+  "status": "beta",
+  "access": "free",
+  "discovery": {
+    "intents": [
+      "write a brief or message",
+      "collect long-form text"
+    ],
+    "useFor": [
+      "briefs",
+      "comments",
+      "descriptions"
+    ],
+    "avoidFor": [
+      "single values (use Text field)"
+    ],
+    "keywords": [
+      "multiline",
+      "text area",
+      "counter",
+      "message"
+    ]
+  },
+  "composition": {},
+  "relations": [
+    {
+      "type": "alternative-to",
+      "target": "text-field"
+    }
+  ],
+  "accessibility": {
+    "requirements": [
+      "The counter is linked with aria-describedby and announced politely."
+    ]
+  },
+  "guidance": {
+    "design": [
+      "Start at four rows and allow vertical resize."
+    ],
+    "implementation": [
+      "Set maxLength to show the counter."
+    ],
+    "commonMistakes": [
+      "Hiding the limit until the user hits it."
+    ]
+  },
+  "exampleIds": [
+    "textarea-counter"
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "id": "form-layout",
+  "kind": "pattern",
+  "title": "Form layout",
+  "category": "Forms",
+  "summary": "Section titles on the left, fields in two columns, actions pinned in the footer.",
+  "status": "experimental",
+  "access": "free",
+  "discovery": {
+    "intents": [
+      "lay out a long form"
+    ],
+    "useFor": [
+      "campaign setup",
+      "settings pages"
+    ],
+    "avoidFor": [
+      "one or two fields"
+    ],
+    "keywords": [
+      "form",
+      "settings",
+      "layout"
+    ]
+  },
+  "composition": {},
+  "relations": [
+    {
+      "type": "composes",
+      "target": "text-field"
+    }
+  ],
+  "accessibility": {
+    "requirements": [
+      "Group sections with headings."
+    ]
+  },
+  "guidance": {
+    "design": [
+      "Two columns on desktop, one on phones.",
+      "Show save state in the footer."
+    ],
+    "implementation": [
+      "Keep primary action last."
+    ],
+    "commonMistakes": [
+      "Placeholder-only fields."
+    ]
+  },
+  "exampleIds": []
+}

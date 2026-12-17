@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "id": "alert",
+  "kind": "component",
+  "title": "Alert",
+  "category": "Status and feedback",
+  "summary": "An inline message next to what it describes, in info, success, warning or danger tones.",
+  "status": "beta",
+  "access": "free",
+  "discovery": {
+    "intents": [
+      "warn about a problem on this page",
+      "confirm something worked"
+    ],
+    "useFor": [
+      "budget warnings",
+      "payment failures",
+      "integration status"
+    ],
+    "avoidFor": [
+      "global messages (use Banner)",
+      "transient confirmations (use Toast)"
+    ],
+    "keywords": [
+      "message",
+      "notice",
+      "callout",
+      "warning",
+      "error"
+    ]
+  },
+  "composition": {},
+  "relations": [
+    {
+      "type": "alternative-to",
+      "target": "toast"
+    },
+    {
+      "type": "alternative-to",
+      "target": "banner"
+    }
+  ],
+  "accessibility": {
+    "requirements": [
+      "Danger uses role=\"alert\"; other tones use role=\"status\".",
+      "The dismiss button is labelled."
+    ],
+    "dynamicContent": [
+      "Alerts added after load are announced by their live region role."
+    ]
+  },
+  "guidance": {
+    "design": [
+      "Title says what happened, body says what it means or what to do.",
+      "Offer one next step as a link."
+    ],
+    "implementation": [
+      "Place it next to the thing it describes."
+    ],
+    "commonMistakes": [
+      "Stacking several alerts at the top of a page."
+    ]
+  },
+  "exampleIds": [
+    "alert-tones"
+  ]
+}

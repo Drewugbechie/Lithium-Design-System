@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "description-list",
+  "kind": "component",
+  "title": "Description list",
+  "category": "Data display",
+  "summary": "Label and value pairs aligned left and right.",
+  "status": "experimental",
+  "access": "free",
+  "discovery": {
+    "intents": [
+      "show properties of one record"
+    ],
+    "useFor": [
+      "order summaries",
+      "details sidebars"
+    ],
+    "avoidFor": [
+      "many records (use Data table)"
+    ],
+    "keywords": [
+      "key value",
+      "properties",
+      "details"
+    ]
+  },
+  "composition": {},
+  "relations": [],
+  "accessibility": {
+    "requirements": [
+      "Uses dl, dt and dd."
+    ]
+  },
+  "guidance": {
+    "design": [
+      "Labels tertiary, values primary and medium."
+    ],
+    "implementation": [
+      "Right-align values."
+    ],
+    "commonMistakes": [
+      "Using a table for one record."
+    ]
+  },
+  "exampleIds": []
+}

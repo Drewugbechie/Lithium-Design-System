@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "filter-chip",
+  "kind": "component",
+  "title": "Filter chip",
+  "category": "Selection",
+  "summary": "A toggle chip that turns ink when selected.",
+  "status": "experimental",
+  "access": "free",
+  "discovery": {
+    "intents": [
+      "toggle a filter on and off"
+    ],
+    "useFor": [
+      "platform filters",
+      "quick filters"
+    ],
+    "avoidFor": [
+      "exclusive filters (use Segmented control)"
+    ],
+    "keywords": [
+      "toggle chip",
+      "filter",
+      "pill"
+    ]
+  },
+  "composition": {},
+  "relations": [],
+  "accessibility": {
+    "requirements": [
+      "Button with aria-pressed."
+    ]
+  },
+  "guidance": {
+    "design": [
+      "Selected shows a check and ink fill."
+    ],
+    "implementation": [
+      "Use in a wrapping row."
+    ],
+    "commonMistakes": [
+      "Using colour alone for the selected state."
+    ]
+  },
+  "exampleIds": []
+}

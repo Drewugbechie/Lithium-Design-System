@@ -72,17 +72,37 @@ export type AccessLevel = (typeof accessLevels)[number]
 export type ComponentContract = {
   packageName: string
   exportName: string
+  /** Other components exported from the same source file, such as CardHeader or TabPanel. */
+  parts: string[]
   importPath: string
+  importStatement: string
+  /** True when the source starts with "use client" (it uses state or effects). */
+  clientComponent: boolean
+  description?: string
+  /** Native element attributes the component also accepts. */
+  extends?: string
   props: Array<{ name: string; type: string; required: boolean; defaultValue?: string; description?: string }>
   variants: Array<{ name: string; values: string[] }>
   sourcePath: string
+}
+
+export type Installation = {
+  packageName: string
+  command: string
+  importStatement: string
+  /** Stylesheets to import once, at the app root. */
+  setup: string[]
 }
 
 export type PublishedResource = AuthoredResource & {
   registryVersion: '1.0.0'
   contract?: ComponentContract
   examples: Array<{ id: string; title: string; sourcePath: string; code: string }>
-  installation?: { packageName: string; command: string; importStatement: string }
+  installation?: Installation
+  /** Full component source, so people and agents can copy it into their own project. */
+  source?: { path: string; code: string }
+  /** True when the component ships in @lithium/ui. False means designed and specified, not yet built. */
+  implemented: boolean
   searchText: string
 }
 

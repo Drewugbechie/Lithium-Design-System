@@ -9,12 +9,17 @@ export default tseslint.config(
   ...tseslint.configs.recommended,
   {
     files: ['**/*.{ts,tsx}'],
-    plugins: { '@next/next': nextPlugin, 'react-hooks': reactHooks },
+    plugins: { 'react-hooks': reactHooks },
+    rules: reactHooks.configs.recommended.rules,
+  },
+  {
+    // Next.js rules apply to the docs app only. @lithium/ui is framework-neutral.
+    files: ['apps/docs/**/*.{ts,tsx}'],
+    plugins: { '@next/next': nextPlugin },
     settings: { next: { rootDir: 'apps/docs/' } },
     rules: {
       ...nextPlugin.configs.recommended.rules,
       ...nextPlugin.configs['core-web-vitals'].rules,
-      ...reactHooks.configs.recommended.rules,
     },
   },
   {

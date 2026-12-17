@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "id": "mobile-tab-bar",
+  "kind": "component",
+  "title": "Mobile tab bar",
+  "category": "Navigation",
+  "summary": "Top bar plus a four or five item tab bar on phones.",
+  "status": "experimental",
+  "access": "free",
+  "discovery": {
+    "intents": [
+      "navigate an app on a phone"
+    ],
+    "useFor": [
+      "mobile apps"
+    ],
+    "avoidFor": [
+      "desktop"
+    ],
+    "keywords": [
+      "bottom nav",
+      "tab bar",
+      "mobile"
+    ]
+  },
+  "composition": {},
+  "relations": [],
+  "accessibility": {
+    "requirements": [
+      "nav landmark with aria-current; labels always visible."
+    ]
+  },
+  "guidance": {
+    "design": [
+      "Labels under icons, 64 px tall."
+    ],
+    "implementation": [
+      "Four or five items."
+    ],
+    "commonMistakes": [
+      "Icon-only tabs."
+    ]
+  },
+  "exampleIds": []
+}

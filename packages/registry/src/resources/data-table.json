@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "id": "data-table",
+  "kind": "component",
+  "title": "Data table",
+  "category": "Data display",
+  "summary": "A table in a tray with white rows, inline progress, status and row actions.",
+  "status": "experimental",
+  "access": "free",
+  "discovery": {
+    "intents": [
+      "compare records",
+      "scan many rows"
+    ],
+    "useFor": [
+      "campaign lists",
+      "orders"
+    ],
+    "avoidFor": [
+      "two or three values (use a description list)"
+    ],
+    "keywords": [
+      "table",
+      "grid",
+      "rows",
+      "columns"
+    ]
+  },
+  "composition": {},
+  "relations": [
+    {
+      "type": "composes",
+      "target": "status-chip"
+    },
+    {
+      "type": "composes",
+      "target": "progress-bar"
+    }
+  ],
+  "accessibility": {
+    "requirements": [
+      "Uses table, th scope and caption.",
+      "Row actions are labelled with the row name."
+    ]
+  },
+  "guidance": {
+    "design": [
+      "Tray header, white rows, hairline dividers.",
+      "Right-align numbers and use tabular figures."
+    ],
+    "implementation": [
+      "Make wide tables scroll inside their own box."
+    ],
+    "commonMistakes": [
+      "Div grids that lose table semantics."
+    ]
+  },
+  "exampleIds": []
+}

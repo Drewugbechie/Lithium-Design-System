@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "id": "sidebar",
+  "kind": "pattern",
+  "title": "Sidebar",
+  "category": "Navigation",
+  "summary": "Grey app sidebar with workspace switcher, search, grouped sections, setup card and user row.",
+  "status": "experimental",
+  "access": "free",
+  "discovery": {
+    "intents": [
+      "navigate an app"
+    ],
+    "useFor": [
+      "app shells"
+    ],
+    "avoidFor": [
+      "marketing sites"
+    ],
+    "keywords": [
+      "nav",
+      "sidebar",
+      "menu",
+      "shell"
+    ]
+  },
+  "composition": {},
+  "relations": [
+    {
+      "type": "composes",
+      "target": "badge"
+    }
+  ],
+  "accessibility": {
+    "requirements": [
+      "A nav landmark with aria-current on the active item."
+    ]
+  },
+  "guidance": {
+    "design": [
+      "Active item lifts into white with a raised shadow.",
+      "Collapses to icons under 1024 px, becomes a tab bar on phones."
+    ],
+    "implementation": [
+      "Group sections with collapsible headers."
+    ],
+    "commonMistakes": [
+      "Sticky sidebars that trap content on small screens."
+    ]
+  },
+  "exampleIds": []
+}
