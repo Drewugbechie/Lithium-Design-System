@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "id": "pagination",
+  "kind": "component",
+  "title": "Pagination",
+  "category": "Navigation",
+  "summary": "Showing N to M of total, page buttons and a rows-per-page select.",
+  "status": "experimental",
+  "access": "free",
+  "discovery": {
+    "intents": [
+      "move through pages of results"
+    ],
+    "useFor": [
+      "tables"
+    ],
+    "avoidFor": [
+      "infinite feeds"
+    ],
+    "keywords": [
+      "pages",
+      "paging",
+      "next"
+    ]
+  },
+  "composition": {},
+  "relations": [],
+  "accessibility": {
+    "requirements": [
+      "nav with aria-label Pagination and aria-current on the active page."
+    ]
+  },
+  "guidance": {
+    "design": [
+      "Ink fill for the current page."
+    ],
+    "implementation": [
+      "Keep prev and next buttons a fixed width."
+    ],
+    "commonMistakes": [
+      "Hiding the total count."
+    ]
+  },
+  "exampleIds": []
+}

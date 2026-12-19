@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "id": "tabs",
+  "kind": "component",
+  "title": "Tabs",
+  "category": "Navigation",
+  "summary": "Switches between views that share one place on the page. Underline and pill variants.",
+  "status": "beta",
+  "access": "free",
+  "discovery": {
+    "intents": [
+      "switch between sections of a page",
+      "change how a collection is displayed"
+    ],
+    "useFor": [
+      "record detail sections",
+      "view switchers"
+    ],
+    "avoidFor": [
+      "filters (use Segmented control)",
+      "steps in a flow (use Stepper)"
+    ],
+    "keywords": [
+      "tab",
+      "tablist",
+      "sections",
+      "views"
+    ]
+  },
+  "composition": {},
+  "relations": [
+    {
+      "type": "alternative-to",
+      "target": "segmented-control"
+    }
+  ],
+  "accessibility": {
+    "requirements": [
+      "Follows the WAI-ARIA tabs pattern with roving tab index.",
+      "Panels are labelled by their tab."
+    ],
+    "keyboard": [
+      "Left and Right move between tabs.",
+      "Home and End jump to the first and last tab."
+    ]
+  },
+  "guidance": {
+    "design": [
+      "Underline for sections of a page, pill for display modes.",
+      "Counts sit inside the tab."
+    ],
+    "implementation": [
+      "Compose Tabs, TabList, Tab and TabPanel."
+    ],
+    "commonMistakes": [
+      "Nesting tabs inside tabs."
+    ]
+  },
+  "exampleIds": [
+    "tabs-underline",
+    "tabs-pill"
+  ]
+}

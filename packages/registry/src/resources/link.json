@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "link",
+  "kind": "component",
+  "title": "Link",
+  "category": "Navigation",
+  "summary": "Inline, standalone and external links.",
+  "status": "experimental",
+  "access": "free",
+  "discovery": {
+    "intents": [
+      "navigate to another page"
+    ],
+    "useFor": [
+      "body text links",
+      "view all links"
+    ],
+    "avoidFor": [
+      "actions that change data (use Button)"
+    ],
+    "keywords": [
+      "anchor",
+      "href",
+      "external"
+    ]
+  },
+  "composition": {},
+  "relations": [],
+  "accessibility": {
+    "requirements": [
+      "Inline links are underlined.",
+      "External links show an icon and say so in the label."
+    ]
+  },
+  "guidance": {
+    "design": [
+      "Standalone links use an arrow."
+    ],
+    "implementation": [
+      "Use a native anchor."
+    ],
+    "commonMistakes": [
+      "Links that look like buttons for actions."
+    ]
+  },
+  "exampleIds": []
+}

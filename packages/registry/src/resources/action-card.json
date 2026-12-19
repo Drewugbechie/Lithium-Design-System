@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "action-card",
+  "kind": "pattern",
+  "title": "Action card",
+  "category": "Data display",
+  "summary": "A metric card with a next step: balance and Add funds, queue and Open queue.",
+  "status": "experimental",
+  "access": "free",
+  "discovery": {
+    "intents": [
+      "pair a number with the action it needs"
+    ],
+    "useFor": [
+      "wallet balance",
+      "approval queues"
+    ],
+    "avoidFor": [
+      "metrics with no action"
+    ],
+    "keywords": [
+      "card",
+      "action",
+      "queue"
+    ]
+  },
+  "composition": {},
+  "relations": [
+    {
+      "type": "composes",
+      "target": "card"
+    },
+    {
+      "type": "composes",
+      "target": "button"
+    }
+  ],
+  "accessibility": {
+    "requirements": [
+      "The action button names the action."
+    ]
+  },
+  "guidance": {
+    "design": [
+      "One button per card, bottom right."
+    ],
+    "implementation": [
+      "Use ink for money actions."
+    ],
+    "commonMistakes": [
+      "Several buttons in one card."
+    ]
+  },
+  "exampleIds": []
+}

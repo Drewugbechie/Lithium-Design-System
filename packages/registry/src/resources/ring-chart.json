@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "ring-chart",
+  "kind": "component",
+  "title": "Ring chart",
+  "category": "Charts",
+  "summary": "One or two concentric progress rings with a tooltip.",
+  "status": "experimental",
+  "access": "free",
+  "discovery": {
+    "intents": [
+      "show one or two percentages"
+    ],
+    "useFor": [
+      "stock sold",
+      "storage used"
+    ],
+    "avoidFor": [
+      "more than two values"
+    ],
+    "keywords": [
+      "donut",
+      "ring",
+      "radial"
+    ]
+  },
+  "composition": {},
+  "relations": [],
+  "accessibility": {
+    "requirements": [
+      "Values appear as text next to the rings."
+    ]
+  },
+  "guidance": {
+    "design": [
+      "Rounded ends, 14 px stroke."
+    ],
+    "implementation": [
+      "Start at 12 o clock."
+    ],
+    "commonMistakes": [
+      "Rings without numbers."
+    ]
+  },
+  "exampleIds": []
+}

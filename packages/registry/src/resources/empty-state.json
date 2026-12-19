@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "empty-state",
+  "kind": "pattern",
+  "title": "Empty state",
+  "category": "Loading and states",
+  "summary": "A stacked card illustration, a title, one line of why and a next step.",
+  "status": "experimental",
+  "access": "free",
+  "discovery": {
+    "intents": [
+      "explain why there is nothing here"
+    ],
+    "useFor": [
+      "first use",
+      "no search results"
+    ],
+    "avoidFor": [
+      "errors (use Error state)"
+    ],
+    "keywords": [
+      "empty",
+      "zero state",
+      "no results"
+    ]
+  },
+  "composition": {},
+  "relations": [],
+  "accessibility": {
+    "requirements": [
+      "Title is a heading; the illustration is decorative."
+    ]
+  },
+  "guidance": {
+    "design": [
+      "Say what to do next with one button."
+    ],
+    "implementation": [
+      "Keep inline empty states to two short lines."
+    ],
+    "commonMistakes": [
+      "\"Nothing to see here.\""
+    ]
+  },
+  "exampleIds": []
+}

@@ -5,13 +5,16 @@ export type ResourceFilters = {
   category?: string
   status?: ResourceStatus
   access?: AccessLevel
+  /** true: ships in @lithium/ui. false: designed and specified, not built yet. */
+  implemented?: boolean
 }
 
 const matchesFilters = (resource: PublishedResource, filters: ResourceFilters) =>
   (!filters.kind || resource.kind === filters.kind) &&
   (!filters.category || resource.category === filters.category) &&
   (!filters.status || resource.status === filters.status) &&
-  (!filters.access || resource.access === filters.access)
+  (!filters.access || resource.access === filters.access) &&
+  (filters.implemented === undefined || resource.implemented === filters.implemented)
 
 export function getResource(registry: Registry, id: string) {
   return registry.resources.find((resource) => resource.id === id)
@@ -21,9 +24,12 @@ export function listResources(registry: Registry, filters: ResourceFilters = {})
   return registry.resources.filter((resource) => matchesFilters(resource, filters))
 }
 
+// Filler words match almost every title and drown out the words that carry the intent.
+const stopWords = new Set(['a', 'an', 'the', 'to', 'of', 'for', 'in', 'on', 'at', 'by', 'and', 'or', 'with', 'my', 'me', 'i', 'it', 'is', 'be', 'that', 'this', 'from', 'into', 'some'])
+
 export function searchResources(registry: Registry, query: string, filters: ResourceFilters = {}) {
-  const terms = query.toLocaleLowerCase('en').trim().split(/\s+/).filter(Boolean)
-  if (terms.length === 0) return listResources(registry, filters)
+  const terms = query.toLocaleLowerCase('en').trim().split(/\s+/).filter((term) => term.length > 1 && !stopWords.has(term))
+  if (terms.length === 0) return listResources(registry, filters).map((resource) => ({ resource, score: 0 }))
 
   return listResources(registry, filters)
     .map((resource) => {

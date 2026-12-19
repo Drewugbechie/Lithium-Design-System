@@ -1,17 +1,159 @@
 {
   "$schema": "https://tr.designtokens.org/format/",
   "color": {
-    "background": { "$type": "color", "$value": "{color.neutral.50}" },
-    "surface": { "$type": "color", "$value": "{color.neutral.0}" },
-    "surfaceRaised": { "$type": "color", "$value": "{color.neutral.0}" },
-    "foreground": { "$type": "color", "$value": "{color.neutral.950}" },
-    "muted": { "$type": "color", "$value": "{color.neutral.500}" },
-    "border": { "$type": "color", "$value": "{color.neutral.300}" },
-    "borderSubtle": { "$type": "color", "$value": "{color.neutral.100}" },
-    "accent": { "$type": "color", "$value": "{color.blue.600}" },
-    "focus": { "$type": "color", "$value": "{color.blue.600}" },
-    "success": { "$type": "color", "$value": "{color.green.500}" },
-    "warning": { "$type": "color", "$value": "{color.amber.500}" },
-    "danger": { "$type": "color", "$value": "{color.red.500}" }
+    "$type": "color",
+    "bg": {
+      "canvas": {
+        "$value": "{color.canvas}"
+      },
+      "tray": {
+        "$value": "{color.neutral.100}"
+      },
+      "surface": {
+        "$value": "{color.neutral.0}"
+      },
+      "sunken": {
+        "$value": "{color.sunken}"
+      },
+      "inverse": {
+        "$value": "{color.neutral.900}"
+      }
+    },
+    "text": {
+      "primary": {
+        "$value": "{color.neutral.900}"
+      },
+      "secondary": {
+        "$value": "{color.neutral.600}"
+      },
+      "tertiary": {
+        "$value": "{color.neutral.500}"
+      },
+      "disabled": {
+        "$value": "{color.neutral.400}"
+      },
+      "inverse": {
+        "$value": "{color.neutral.0}"
+      },
+      "link": {
+        "$value": "{color.blue.600}"
+      }
+    },
+    "border": {
+      "default": {
+        "$value": "{color.neutral.200}"
+      },
+      "subtle": {
+        "$value": "{color.sunken}"
+      },
+      "strong": {
+        "$value": "{color.neutral.300}"
+      }
+    },
+    "action": {
+      "primary": {
+        "$value": "{color.blue.600}"
+      },
+      "primaryHover": {
+        "$value": "{color.blue.700}"
+      },
+      "primaryFg": {
+        "$value": "{color.neutral.0}"
+      },
+      "ink": {
+        "$value": "{color.neutral.900}"
+      },
+      "inkHover": {
+        "$value": "{color.neutral.800}"
+      },
+      "inkFg": {
+        "$value": "{color.neutral.0}"
+      },
+      "selectedBg": {
+        "$value": "{color.blue.100}"
+      },
+      "selectedFg": {
+        "$value": "{color.blue.700}"
+      }
+    },
+    "focus": {
+      "$value": "{color.blue.400}"
+    },
+    "success": {
+      "solid": {
+        "$value": "{color.green.600}"
+      },
+      "fg": {
+        "$value": "{color.green.700}"
+      },
+      "bg": {
+        "$value": "{color.green.100}"
+      },
+      "border": {
+        "$value": "{color.green.300}"
+      }
+    },
+    "danger": {
+      "solid": {
+        "$value": "{color.red.700}"
+      },
+      "fg": {
+        "$value": "{color.red.700}"
+      },
+      "bg": {
+        "$value": "{color.red.100}"
+      },
+      "border": {
+        "$value": "{color.red.300}"
+      }
+    },
+    "warning": {
+      "solid": {
+        "$value": "{color.orange.700}"
+      },
+      "fg": {
+        "$value": "{color.orange.700}"
+      },
+      "bg": {
+        "$value": "{color.orange.100}"
+      },
+      "border": {
+        "$value": "{color.orange.300}"
+      }
+    },
+    "info": {
+      "solid": {
+        "$value": "{color.blue.600}"
+      },
+      "fg": {
+        "$value": "{color.blue.600}"
+      },
+      "bg": {
+        "$value": "{color.blue.50}"
+      },
+      "border": {
+        "$value": "{color.blue.200}"
+      }
+    },
+    "series": {
+      "1": {
+        "$value": "{color.data.blue}"
+      },
+      "2": {
+        "$value": "{color.data.orange}"
+      },
+      "3": {
+        "$value": "{color.data.teal}"
+      },
+      "4": {
+        "$value": "{color.data.purple}"
+      },
+      "5": {
+        "$value": "{color.data.pink}"
+      },
+      "empty": {
+        "$value": "{color.data.empty}"
+      }
+    }
   }
 }

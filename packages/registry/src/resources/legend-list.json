@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "id": "legend-list",
+  "kind": "component",
+  "title": "Legend list",
+  "category": "Data display",
+  "summary": "Rows with a series dot, name, share tag and value with change.",
+  "status": "experimental",
+  "access": "free",
+  "discovery": {
+    "intents": [
+      "explain chart series"
+    ],
+    "useFor": [
+      "under charts"
+    ],
+    "avoidFor": [
+      "standalone tables"
+    ],
+    "keywords": [
+      "legend",
+      "series",
+      "breakdown"
+    ]
+  },
+  "composition": {},
+  "relations": [
+    {
+      "type": "recommended-with",
+      "target": "hex-mosaic"
+    }
+  ],
+  "accessibility": {
+    "requirements": [
+      "Series names are text, not colour only."
+    ]
+  },
+  "guidance": {
+    "design": [
+      "Order by share, largest first."
+    ],
+    "implementation": [
+      "Match dot colours to series tokens."
+    ],
+    "commonMistakes": [
+      "Legends without values."
+    ]
+  },
+  "exampleIds": []
+}

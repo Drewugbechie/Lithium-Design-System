@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "detail-view",
+  "kind": "pattern",
+  "title": "Detail view",
+  "category": "Layout",
+  "summary": "A summary list on the left, details, a note and line items on the right, with a floating action.",
+  "status": "experimental",
+  "access": "free",
+  "discovery": {
+    "intents": [
+      "show one record in full"
+    ],
+    "useFor": [
+      "orders",
+      "campaign detail"
+    ],
+    "avoidFor": [
+      "lists of records"
+    ],
+    "keywords": [
+      "detail",
+      "record",
+      "order"
+    ]
+  },
+  "composition": {},
+  "relations": [
+    {
+      "type": "composes",
+      "target": "description-list"
+    },
+    {
+      "type": "composes",
+      "target": "split-button"
+    }
+  ],
+  "accessibility": {
+    "requirements": [
+      "Landmarks for main and complementary regions."
+    ]
+  },
+  "guidance": {
+    "design": [
+      "Summary list left at 260 px."
+    ],
+    "implementation": [
+      "Pin the primary action bottom right."
+    ],
+    "commonMistakes": [
+      "Hiding the primary action in a menu."
+    ]
+  },
+  "exampleIds": []
+}

@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "id": "widget-card",
+  "kind": "pattern",
+  "title": "Widget card",
+  "category": "Data display",
+  "summary": "A standalone 20 px radius card with one idea: label top left, answer at the bottom.",
+  "status": "experimental",
+  "access": "free",
+  "discovery": {
+    "intents": [
+      "show one fact on a home screen"
+    ],
+    "useFor": [
+      "bento dashboards"
+    ],
+    "avoidFor": [
+      "dense data"
+    ],
+    "keywords": [
+      "widget",
+      "bento",
+      "home"
+    ]
+  },
+  "composition": {},
+  "relations": [
+    {
+      "type": "composes",
+      "target": "card"
+    }
+  ],
+  "accessibility": {
+    "requirements": [
+      "Each card has a heading."
+    ]
+  },
+  "guidance": {
+    "design": [
+      "300 px tall in a 3 column grid with 20 px gaps."
+    ],
+    "implementation": [
+      "Anchor the answer to the bottom."
+    ],
+    "commonMistakes": [
+      "Several ideas in one card."
+    ]
+  },
+  "exampleIds": []
+}

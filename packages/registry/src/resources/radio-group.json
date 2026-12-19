@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "id": "radio-group",
+  "kind": "component",
+  "title": "Radio group",
+  "category": "Selection",
+  "summary": "A vertical list of mutually exclusive options.",
+  "status": "experimental",
+  "access": "free",
+  "discovery": {
+    "intents": [
+      "choose one of several options"
+    ],
+    "useFor": [
+      "payment models",
+      "plans"
+    ],
+    "avoidFor": [
+      "more than seven options (use Select)"
+    ],
+    "keywords": [
+      "radio",
+      "single choice"
+    ]
+  },
+  "composition": {},
+  "relations": [],
+  "accessibility": {
+    "requirements": [
+      "Native radios in a fieldset with a legend."
+    ],
+    "keyboard": [
+      "Arrow keys move the selection."
+    ]
+  },
+  "guidance": {
+    "design": [
+      "Stack vertically with descriptions when needed."
+    ],
+    "implementation": [
+      "Use a fieldset and legend."
+    ],
+    "commonMistakes": [
+      "Pre-selecting a risky option."
+    ]
+  },
+  "exampleIds": []
+}

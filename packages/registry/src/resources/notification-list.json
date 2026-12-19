@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "notification-list",
+  "kind": "pattern",
+  "title": "Notification centre",
+  "category": "Status and feedback",
+  "summary": "A list of notifications with unread dots, tabs and a bell with count.",
+  "status": "experimental",
+  "access": "free",
+  "discovery": {
+    "intents": [
+      "review recent activity"
+    ],
+    "useFor": [
+      "app notifications"
+    ],
+    "avoidFor": [
+      "real-time critical errors"
+    ],
+    "keywords": [
+      "inbox",
+      "notifications",
+      "bell",
+      "activity"
+    ]
+  },
+  "composition": {},
+  "relations": [
+    {
+      "type": "composes",
+      "target": "avatar"
+    },
+    {
+      "type": "composes",
+      "target": "tabs"
+    }
+  ],
+  "accessibility": {
+    "requirements": [
+      "Unread state has a text label, not only a dot."
+    ]
+  },
+  "guidance": {
+    "design": [
+      "Unread rows use a blue 50 tint."
+    ],
+    "implementation": [
+      "Mark all as read in the header."
+    ],
+    "commonMistakes": [
+      "Infinite unsorted lists."
+    ]
+  },
+  "exampleIds": []
+}

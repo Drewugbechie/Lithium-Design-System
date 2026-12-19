@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "id": "switch",
+  "kind": "component",
+  "title": "Switch",
+  "category": "Selection",
+  "summary": "An on and off setting that takes effect immediately.",
+  "status": "beta",
+  "access": "free",
+  "discovery": {
+    "intents": [
+      "turn a setting on or off"
+    ],
+    "useFor": [
+      "preferences",
+      "feature toggles"
+    ],
+    "avoidFor": [
+      "choices saved with a submit button (use Checkbox)"
+    ],
+    "keywords": [
+      "toggle",
+      "on off",
+      "setting"
+    ]
+  },
+  "composition": {},
+  "relations": [
+    {
+      "type": "alternative-to",
+      "target": "checkbox"
+    }
+  ],
+  "accessibility": {
+    "requirements": [
+      "Native checkbox with role=\"switch\".",
+      "The label says what turns on."
+    ],
+    "keyboard": [
+      "Space toggles the switch."
+    ]
+  },
+  "guidance": {
+    "design": [
+      "Changes apply at once, with no save button."
+    ],
+    "implementation": [
+      "Give feedback with a toast if the change is not obvious."
+    ],
+    "commonMistakes": [
+      "Using a switch inside a form that needs submitting."
+    ]
+  },
+  "exampleIds": [
+    "switch-settings"
+  ]
+}

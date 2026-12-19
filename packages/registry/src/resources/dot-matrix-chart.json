@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "dot-matrix-chart",
+  "kind": "component",
+  "title": "Dot matrix chart",
+  "category": "Charts",
+  "summary": "Bars drawn as 6 px dots on a full grid of empty dots.",
+  "status": "experimental",
+  "access": "free",
+  "discovery": {
+    "intents": [
+      "show a daily trend"
+    ],
+    "useFor": [
+      "revenue over time"
+    ],
+    "avoidFor": [
+      "precise comparisons"
+    ],
+    "keywords": [
+      "dots",
+      "bar chart",
+      "trend",
+      "time series"
+    ]
+  },
+  "composition": {},
+  "relations": [
+    {
+      "type": "alternative-to",
+      "target": "bar-chart"
+    }
+  ],
+  "accessibility": {
+    "requirements": [
+      "Provide a text summary with the range."
+    ]
+  },
+  "guidance": {
+    "design": [
+      "One series colour, empty dots use the grid tint."
+    ],
+    "implementation": [
+      "Label five evenly spaced dates."
+    ],
+    "commonMistakes": [
+      "Using several colours."
+    ]
+  },
+  "exampleIds": []
+}

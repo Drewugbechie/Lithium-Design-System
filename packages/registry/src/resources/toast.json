@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "id": "toast",
+  "kind": "component",
+  "title": "Toast",
+  "category": "Status and feedback",
+  "summary": "A dark message bottom left with an optional action.",
+  "status": "experimental",
+  "access": "free",
+  "discovery": {
+    "intents": [
+      "confirm an action happened",
+      "offer undo"
+    ],
+    "useFor": [
+      "archive with undo",
+      "export started"
+    ],
+    "avoidFor": [
+      "errors that need fixing (use Alert)"
+    ],
+    "keywords": [
+      "snackbar",
+      "notification",
+      "toast"
+    ]
+  },
+  "composition": {},
+  "relations": [
+    {
+      "type": "alternative-to",
+      "target": "alert"
+    }
+  ],
+  "accessibility": {
+    "requirements": [
+      "Announced through a polite live region.",
+      "Toasts with actions stay until dismissed."
+    ]
+  },
+  "guidance": {
+    "design": [
+      "Max three stacked."
+    ],
+    "implementation": [
+      "Auto-dismiss after 5 seconds unless there is an action."
+    ],
+    "commonMistakes": [
+      "Errors that disappear before they are read."
+    ]
+  },
+  "exampleIds": []
+}

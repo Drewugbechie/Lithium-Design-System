@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "text-field",
+  "kind": "component",
+  "title": "Text field",
+  "category": "Forms",
+  "summary": "A labelled single-line input with description, error and inline adornments.",
+  "status": "beta",
+  "access": "free",
+  "discovery": {
+    "intents": [
+      "collect a short text value",
+      "enter a number with a unit",
+      "search"
+    ],
+    "useFor": [
+      "forms",
+      "search bars",
+      "currency inputs"
+    ],
+    "avoidFor": [
+      "long text (use Textarea)",
+      "picking from a list (use Select)"
+    ],
+    "keywords": [
+      "input",
+      "field",
+      "form",
+      "text box",
+      "search"
+    ]
+  },
+  "composition": {},
+  "relations": [
+    {
+      "type": "alternative-to",
+      "target": "textarea"
+    },
+    {
+      "type": "recommended-with",
+      "target": "form-layout"
+    }
+  ],
+  "accessibility": {
+    "requirements": [
+      "Every field has a visible label, or a visually hidden one when context names it.",
+      "Errors set aria-invalid and are linked with aria-describedby.",
+      "Required fields say \"(required)\" in text."
+    ],
+    "keyboard": [
+      "Standard text input keys."
+    ]
+  },
+  "guidance": {
+    "design": [
+      "40 px tall, 8 px radius.",
+      "Sunken appearance only for search bars.",
+      "Errors say what went wrong and how to fix it."
+    ],
+    "implementation": [
+      "Use leading and trailing for symbols and units instead of putting them in the value."
+    ],
+    "commonMistakes": [
+      "Using the placeholder as the label.",
+      "Clearing the field after an error."
+    ]
+  },
+  "exampleIds": [
+    "text-field-states"
+  ]
+}

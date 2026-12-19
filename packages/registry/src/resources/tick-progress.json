@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "tick-progress",
+  "kind": "component",
+  "title": "Tick progress",
+  "category": "Data display",
+  "summary": "Counts of items as a row of ticks with a total and change.",
+  "status": "experimental",
+  "access": "free",
+  "discovery": {
+    "intents": [
+      "show how many of a set are done"
+    ],
+    "useFor": [
+      "board columns",
+      "reviews"
+    ],
+    "avoidFor": [
+      "percent of a continuous value (use Progress bar)"
+    ],
+    "keywords": [
+      "ticks",
+      "count",
+      "progress"
+    ]
+  },
+  "composition": {},
+  "relations": [
+    {
+      "type": "alternative-to",
+      "target": "progress-bar"
+    }
+  ],
+  "accessibility": {
+    "requirements": [
+      "Expose the count as text, for example 12 of 32."
+    ]
+  },
+  "guidance": {
+    "design": [
+      "4 px ticks, 3 px gaps."
+    ],
+    "implementation": [
+      "Cap at about 40 ticks."
+    ],
+    "commonMistakes": [
+      "Ticks with no number."
+    ]
+  },
+  "exampleIds": []
+}

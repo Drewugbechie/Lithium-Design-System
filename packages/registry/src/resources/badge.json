@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "id": "badge",
+  "kind": "component",
+  "title": "Badge",
+  "category": "Status and feedback",
+  "summary": "A small count or value label.",
+  "status": "beta",
+  "access": "free",
+  "discovery": {
+    "intents": [
+      "show an unread count",
+      "label a value such as a percentage"
+    ],
+    "useFor": [
+      "navigation counts",
+      "share percentages",
+      "sizes and quantities"
+    ],
+    "avoidFor": [
+      "status meaning (use Status chip)"
+    ],
+    "keywords": [
+      "count",
+      "pill",
+      "tag",
+      "number"
+    ]
+  },
+  "composition": {},
+  "relations": [
+    {
+      "type": "alternative-to",
+      "target": "status-chip"
+    }
+  ],
+  "accessibility": {
+    "requirements": [
+      "Add visually hidden context to bare numbers, for example \"3 unread messages\"."
+    ]
+  },
+  "guidance": {
+    "design": [
+      "Solid for counts that need attention, outline for quiet counts.",
+      "Tag shape for values like 51% or 10.5 US."
+    ],
+    "implementation": [
+      "Use tabular figures so counts do not jitter."
+    ],
+    "commonMistakes": [
+      "Using colour alone to signal urgency."
+    ]
+  },
+  "exampleIds": [
+    "badge-counts"
+  ]
+}

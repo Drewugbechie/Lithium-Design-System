@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "hex-mosaic",
+  "kind": "component",
+  "title": "Hex mosaic",
+  "category": "Charts",
+  "summary": "Share of a total as hexagons coloured by series.",
+  "status": "experimental",
+  "access": "free",
+  "discovery": {
+    "intents": [
+      "show share of a total"
+    ],
+    "useFor": [
+      "revenue by campaign"
+    ],
+    "avoidFor": [
+      "trends over time"
+    ],
+    "keywords": [
+      "hexagon",
+      "share",
+      "part to whole",
+      "chart"
+    ]
+  },
+  "composition": {},
+  "relations": [
+    {
+      "type": "recommended-with",
+      "target": "legend-list"
+    }
+  ],
+  "accessibility": {
+    "requirements": [
+      "Provide a text summary and the legend list."
+    ]
+  },
+  "guidance": {
+    "design": [
+      "Five series at most plus the empty tint."
+    ],
+    "implementation": [
+      "Each hex is a fixed slice."
+    ],
+    "commonMistakes": [
+      "Using red or green as a series."
+    ]
+  },
+  "exampleIds": []
+}

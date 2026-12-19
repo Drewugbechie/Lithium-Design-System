@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "id": "bar-chart",
+  "kind": "component",
+  "title": "Bar chart",
+  "category": "Charts",
+  "summary": "Simple rounded bars with the current period highlighted.",
+  "status": "experimental",
+  "access": "free",
+  "discovery": {
+    "intents": [
+      "compare a few periods"
+    ],
+    "useFor": [
+      "monthly sales"
+    ],
+    "avoidFor": [
+      "long time series (use Dot matrix chart)"
+    ],
+    "keywords": [
+      "bars",
+      "monthly",
+      "histogram"
+    ]
+  },
+  "composition": {},
+  "relations": [],
+  "accessibility": {
+    "requirements": [
+      "Provide values as text or in a table."
+    ]
+  },
+  "guidance": {
+    "design": [
+      "Highlight the latest bar in brand blue, others in blue 100."
+    ],
+    "implementation": [
+      "Five to twelve bars."
+    ],
+    "commonMistakes": [
+      "3D or gradient bars."
+    ]
+  },
+  "exampleIds": []
+}

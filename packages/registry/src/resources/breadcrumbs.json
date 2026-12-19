@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "id": "breadcrumbs",
+  "kind": "component",
+  "title": "Breadcrumbs",
+  "category": "Navigation",
+  "summary": "Shows where a page sits, with a collapsed variant.",
+  "status": "experimental",
+  "access": "free",
+  "discovery": {
+    "intents": [
+      "show location in a hierarchy"
+    ],
+    "useFor": [
+      "detail pages"
+    ],
+    "avoidFor": [
+      "flat sites"
+    ],
+    "keywords": [
+      "breadcrumb",
+      "path",
+      "trail"
+    ]
+  },
+  "composition": {},
+  "relations": [],
+  "accessibility": {
+    "requirements": [
+      "nav with aria-label Breadcrumb and aria-current on the last item."
+    ]
+  },
+  "guidance": {
+    "design": [
+      "Collapse middle levels into a menu."
+    ],
+    "implementation": [
+      "Last item is not a link."
+    ],
+    "commonMistakes": [
+      "Using breadcrumbs as the only navigation."
+    ]
+  },
+  "exampleIds": []
+}

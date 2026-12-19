@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "spinner",
+  "kind": "component",
+  "title": "Spinner",
+  "category": "Loading and states",
+  "summary": "An indeterminate loading indicator for waits under about four seconds.",
+  "status": "beta",
+  "access": "free",
+  "discovery": {
+    "intents": [
+      "show that something is loading"
+    ],
+    "useFor": [
+      "buttons while saving",
+      "small regions"
+    ],
+    "avoidFor": [
+      "long tasks you can measure (use Progress bar)",
+      "page loads (use Skeleton)"
+    ],
+    "keywords": [
+      "loader",
+      "loading",
+      "busy"
+    ]
+  },
+  "composition": {},
+  "relations": [
+    {
+      "type": "alternative-to",
+      "target": "skeleton"
+    }
+  ],
+  "accessibility": {
+    "requirements": [
+      "role=\"status\" with a text label."
+    ]
+  },
+  "guidance": {
+    "design": [
+      "Use the button loading state rather than a separate spinner where possible."
+    ],
+    "implementation": [
+      "Keeps spinning slowly when reduced motion is on, since it carries meaning."
+    ],
+    "commonMistakes": [
+      "Showing a spinner for under 300 ms."
+    ]
+  },
+  "exampleIds": [
+    "spinner-sizes"
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "id": "segmented-control",
+  "kind": "component",
+  "title": "Segmented control",
+  "category": "Selection",
+  "summary": "Two to four mutually exclusive filters on a raised white thumb.",
+  "status": "beta",
+  "access": "free",
+  "discovery": {
+    "intents": [
+      "filter a list by a few states",
+      "switch between two to four views of the same data"
+    ],
+    "useFor": [
+      "list filters",
+      "date range presets"
+    ],
+    "avoidFor": [
+      "more than four options (use Select)",
+      "switching pages (use Tabs)"
+    ],
+    "keywords": [
+      "filter",
+      "toggle group",
+      "radio group",
+      "pills"
+    ]
+  },
+  "composition": {},
+  "relations": [
+    {
+      "type": "alternative-to",
+      "target": "tabs"
+    }
+  ],
+  "accessibility": {
+    "requirements": [
+      "Native radio buttons inside role=\"radiogroup\" with an accessible name.",
+      "Attention dots have a text label."
+    ],
+    "keyboard": [
+      "Arrow keys move the selection."
+    ]
+  },
+  "guidance": {
+    "design": [
+      "Keep labels short. Use the attention dot for items that need action."
+    ],
+    "implementation": [
+      "Pass aria-label describing what is being filtered."
+    ],
+    "commonMistakes": [
+      "Using it for navigation between pages."
+    ]
+  },
+  "exampleIds": [
+    "segmented-control-filter"
+  ]
+}

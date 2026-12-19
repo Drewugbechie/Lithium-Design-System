@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "metric-card",
+  "kind": "pattern",
+  "title": "Metric card",
+  "category": "Data display",
+  "summary": "A header strip, one big number and its change, in a tray of four.",
+  "status": "experimental",
+  "access": "free",
+  "discovery": {
+    "intents": [
+      "show a key metric"
+    ],
+    "useFor": [
+      "dashboards"
+    ],
+    "avoidFor": [
+      "detailed breakdowns"
+    ],
+    "keywords": [
+      "kpi",
+      "stat",
+      "metric",
+      "number"
+    ]
+  },
+  "composition": {},
+  "relations": [
+    {
+      "type": "composes",
+      "target": "card"
+    },
+    {
+      "type": "composes",
+      "target": "delta"
+    }
+  ],
+  "accessibility": {
+    "requirements": [
+      "The metric has a heading and the change is announced."
+    ]
+  },
+  "guidance": {
+    "design": [
+      "Big number at 32 px, delta and comparison below."
+    ],
+    "implementation": [
+      "Compose Card, IconTile and Delta."
+    ],
+    "commonMistakes": [
+      "More than one big number per card."
+    ]
+  },
+  "exampleIds": []
+}

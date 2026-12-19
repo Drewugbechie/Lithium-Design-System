@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "id": "delta",
+  "kind": "component",
+  "title": "Delta",
+  "category": "Data display",
+  "summary": "A signed change with a direction icon and optional comparison.",
+  "status": "beta",
+  "access": "free",
+  "discovery": {
+    "intents": [
+      "show change against a previous period",
+      "show trend next to a metric"
+    ],
+    "useFor": [
+      "metric cards",
+      "table revenue cells"
+    ],
+    "avoidFor": [
+      "absolute values without a baseline"
+    ],
+    "keywords": [
+      "trend",
+      "change",
+      "increase",
+      "decrease",
+      "kpi"
+    ]
+  },
+  "composition": {},
+  "relations": [
+    {
+      "type": "recommended-with",
+      "target": "metric-card"
+    }
+  ],
+  "accessibility": {
+    "requirements": [
+      "Direction is announced as \"Up\" or \"Down\" in text, not only by colour or arrow."
+    ]
+  },
+  "guidance": {
+    "design": [
+      "Always signed with one decimal.",
+      "Set lowerIsBetter when a decrease is good news; colour flips, the arrow does not."
+    ],
+    "implementation": [
+      "Pass the raw number; the component formats sign and decimals."
+    ],
+    "commonMistakes": [
+      "Showing a red arrow for a cost decrease."
+    ]
+  },
+  "exampleIds": [
+    "delta-directions"
+  ]
+}

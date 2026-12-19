@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "id": "theme-picker",
+  "kind": "component",
+  "title": "Theme picker",
+  "category": "Selection",
+  "summary": "Radial colour orbs with a white-gap selection ring.",
+  "status": "experimental",
+  "access": "free",
+  "discovery": {
+    "intents": [
+      "choose a theme colour"
+    ],
+    "useFor": [
+      "workspace themes"
+    ],
+    "avoidFor": [
+      "precise colour entry"
+    ],
+    "keywords": [
+      "swatch",
+      "colour",
+      "theme"
+    ]
+  },
+  "composition": {},
+  "relations": [],
+  "accessibility": {
+    "requirements": [
+      "Radios with names, not colour only."
+    ]
+  },
+  "guidance": {
+    "design": [
+      "Selected ring: 2 px white then 2 px brand."
+    ],
+    "implementation": [
+      "Six orbs per row."
+    ],
+    "commonMistakes": [
+      "Swatches without names."
+    ]
+  },
+  "exampleIds": []
+}

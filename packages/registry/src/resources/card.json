@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "id": "card",
+  "kind": "component",
+  "title": "Card",
+  "category": "Layout",
+  "summary": "A white surface for one idea. Compose with CardHeader, CardBody, IconTile and Tray.",
+  "status": "beta",
+  "access": "free",
+  "discovery": {
+    "intents": [
+      "group related content",
+      "show a metric with context"
+    ],
+    "useFor": [
+      "dashboards",
+      "settings sections",
+      "metric rows"
+    ],
+    "avoidFor": [
+      "whole pages",
+      "single lines of text"
+    ],
+    "keywords": [
+      "card",
+      "panel",
+      "tray",
+      "tile",
+      "container"
+    ]
+  },
+  "composition": {},
+  "relations": [
+    {
+      "type": "composes",
+      "target": "delta"
+    },
+    {
+      "type": "recommended-with",
+      "target": "metric-card"
+    }
+  ],
+  "accessibility": {
+    "requirements": [
+      "Card titles are real headings at the right level."
+    ]
+  },
+  "guidance": {
+    "design": [
+      "Put rows of cards inside a Tray so they read as one unit.",
+      "12 px radius inside trays, 20 px for standalone widgets."
+    ],
+    "implementation": [
+      "Choose the heading level with level."
+    ],
+    "commonMistakes": [
+      "Nesting cards inside cards."
+    ]
+  },
+  "exampleIds": [
+    "card-metric-tray"
+  ]
+}

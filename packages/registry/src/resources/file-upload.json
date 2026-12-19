@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "file-upload",
+  "kind": "component",
+  "title": "File upload",
+  "category": "Forms",
+  "summary": "A drop zone with uploading, done and error rows.",
+  "status": "experimental",
+  "access": "free",
+  "discovery": {
+    "intents": [
+      "upload files"
+    ],
+    "useFor": [
+      "briefs, footage, brand guides"
+    ],
+    "avoidFor": [
+      "single tiny images (use a picture field)"
+    ],
+    "keywords": [
+      "dropzone",
+      "attachment",
+      "upload"
+    ]
+  },
+  "composition": {},
+  "relations": [],
+  "accessibility": {
+    "requirements": [
+      "The drop zone contains a real file input button.",
+      "Progress and errors are announced."
+    ]
+  },
+  "guidance": {
+    "design": [
+      "Show size, progress and a clear error per file."
+    ],
+    "implementation": [
+      "Validate size and type before uploading."
+    ],
+    "commonMistakes": [
+      "Rejecting files without saying why."
+    ]
+  },
+  "exampleIds": []
+}

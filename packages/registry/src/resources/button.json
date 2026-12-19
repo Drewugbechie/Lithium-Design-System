@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "id": "button",
+  "kind": "component",
+  "title": "Button",
+  "category": "Actions",
+  "summary": "Triggers an action. Primary creates, ink commits money or state, secondary does everything else.",
+  "status": "beta",
+  "access": "free",
+  "discovery": {
+    "intents": [
+      "trigger an action",
+      "submit a form",
+      "create something new"
+    ],
+    "useFor": [
+      "form submission",
+      "toolbar actions",
+      "confirming a step"
+    ],
+    "avoidFor": [
+      "navigating to another page (use a link)",
+      "toggling a setting (use Switch)"
+    ],
+    "keywords": [
+      "cta",
+      "submit",
+      "action",
+      "primary button"
+    ]
+  },
+  "composition": {},
+  "relations": [
+    {
+      "type": "alternative-to",
+      "target": "icon-button"
+    },
+    {
+      "type": "recommended-with",
+      "target": "dialog"
+    }
+  ],
+  "accessibility": {
+    "requirements": [
+      "Use a native button element.",
+      "Give every button a visible text label.",
+      "Keep a visible focus ring."
+    ],
+    "keyboard": [
+      "Enter and Space activate the button."
+    ]
+  },
+  "guidance": {
+    "design": [
+      "One primary button per view.",
+      "Use ink for actions that spend money or change state, like Add funds or Launch.",
+      "Labels are verbs in sentence case, two or three words."
+    ],
+    "implementation": [
+      "Set type=\"submit\" only inside forms; the default is type=\"button\".",
+      "Use loading instead of disabling during async work so the width stays fixed."
+    ],
+    "commonMistakes": [
+      "Using several primary buttons in one view.",
+      "Using a button for navigation."
+    ]
+  },
+  "exampleIds": [
+    "button-variants",
+    "button-sizes-and-states"
+  ]
+}

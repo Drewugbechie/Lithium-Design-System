@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "dialog",
+  "kind": "component",
+  "title": "Dialog",
+  "category": "Overlays",
+  "summary": "A modal for confirmations and short tasks, with a destructive variant.",
+  "status": "experimental",
+  "access": "free",
+  "discovery": {
+    "intents": [
+      "confirm a risky action"
+    ],
+    "useFor": [
+      "delete confirmation"
+    ],
+    "avoidFor": [
+      "long forms (use Sheet)"
+    ],
+    "keywords": [
+      "modal",
+      "confirm",
+      "alert dialog"
+    ]
+  },
+  "composition": {},
+  "relations": [
+    {
+      "type": "alternative-to",
+      "target": "sheet"
+    }
+  ],
+  "accessibility": {
+    "requirements": [
+      "Traps focus, closes on Esc, returns focus to the trigger.",
+      "Destructive dialogs use role=\"alertdialog\"."
+    ],
+    "keyboard": [
+      "Tab cycles inside, Esc closes."
+    ]
+  },
+  "guidance": {
+    "design": [
+      "Name the thing and the consequence. The red button repeats the verb."
+    ],
+    "implementation": [
+      "Use the native dialog element."
+    ],
+    "commonMistakes": [
+      "\"Are you sure?\" with no detail."
+    ]
+  },
+  "exampleIds": []
+}

@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "id": "progress-bar",
+  "kind": "component",
+  "title": "Progress bar",
+  "category": "Loading and states",
+  "summary": "Shows how far along something is, with a budget tone that warns past 90%.",
+  "status": "beta",
+  "access": "free",
+  "discovery": {
+    "intents": [
+      "show progress of an upload or import",
+      "show budget used"
+    ],
+    "useFor": [
+      "imports",
+      "budgets",
+      "uploads"
+    ],
+    "avoidFor": [
+      "unknown short waits (use Spinner)"
+    ],
+    "keywords": [
+      "progress",
+      "meter",
+      "loading",
+      "budget"
+    ]
+  },
+  "composition": {},
+  "relations": [
+    {
+      "type": "alternative-to",
+      "target": "spinner"
+    }
+  ],
+  "accessibility": {
+    "requirements": [
+      "role=\"progressbar\" with value and value text."
+    ]
+  },
+  "guidance": {
+    "design": [
+      "Budget tone turns orange from 90%.",
+      "Show counts like \"340 of 500\" when known."
+    ],
+    "implementation": [
+      "Omit value for an indeterminate bar."
+    ],
+    "commonMistakes": [
+      "Showing a percentage that never moves."
+    ]
+  },
+  "exampleIds": [
+    "progress-bar-budget"
+  ]
+}

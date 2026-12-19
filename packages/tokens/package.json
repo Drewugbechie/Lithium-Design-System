@@ -8,8 +8,14 @@
   },
   "exports": {
     "./theme.css": "./dist/theme.css",
+    "./theme-css": {
+      "types": "./dist/theme-css.d.ts",
+      "import": "./dist/theme-css.js"
+    },
     "./tokens.json": "./dist/tokens.json",
     "./figma-variables.json": "./dist/figma-variables.json"
   },
-  "files": ["dist"]
+  "files": [
+    "dist"
+  ]
 }

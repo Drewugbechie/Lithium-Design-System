@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "avatar",
+  "kind": "component",
+  "title": "Avatar",
+  "category": "Data display",
+  "summary": "Marks a person or entity with an image or initials. Includes AvatarGroup for overlapping stacks.",
+  "status": "beta",
+  "access": "free",
+  "discovery": {
+    "intents": [
+      "show who someone is",
+      "mark a campaign or brand"
+    ],
+    "useFor": [
+      "people lists",
+      "campaign rows",
+      "team cards"
+    ],
+    "avoidFor": [
+      "decorative illustrations"
+    ],
+    "keywords": [
+      "avatar",
+      "initials",
+      "profile",
+      "user",
+      "group"
+    ]
+  },
+  "composition": {},
+  "relations": [],
+  "accessibility": {
+    "requirements": [
+      "The avatar has role=\"img\" and the full name as its label.",
+      "Group overflow reads as \"N more\"."
+    ]
+  },
+  "guidance": {
+    "design": [
+      "Circle for people, square for entities like campaigns and brands.",
+      "Entity tones pass 4.5:1 with white initials."
+    ],
+    "implementation": [
+      "Use AvatarGroup with max to collapse long lists."
+    ],
+    "commonMistakes": [
+      "Using initials without the full name in the accessible label."
+    ]
+  },
+  "exampleIds": [
+    "avatar-people-and-entities"
+  ]
+}

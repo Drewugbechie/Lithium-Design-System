@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "id": "number-field",
+  "kind": "component",
+  "title": "Number field",
+  "category": "Forms",
+  "summary": "A numeric input with decrement and increment buttons.",
+  "status": "experimental",
+  "access": "free",
+  "discovery": {
+    "intents": [
+      "enter a small whole number"
+    ],
+    "useFor": [
+      "quantities",
+      "posts per creator"
+    ],
+    "avoidFor": [
+      "money (use Text field with a currency adornment)"
+    ],
+    "keywords": [
+      "stepper",
+      "quantity",
+      "spin button"
+    ]
+  },
+  "composition": {},
+  "relations": [],
+  "accessibility": {
+    "requirements": [
+      "Buttons are labelled Decrease and Increase."
+    ],
+    "keyboard": [
+      "Up and Down arrows change the value."
+    ]
+  },
+  "guidance": {
+    "design": [
+      "Center the value, keep buttons 40 px."
+    ],
+    "implementation": [
+      "Clamp to min and max."
+    ],
+    "commonMistakes": [
+      "Using it for large numbers."
+    ]
+  },
+  "exampleIds": []
+}

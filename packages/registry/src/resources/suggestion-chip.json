@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "suggestion-chip",
+  "kind": "component",
+  "title": "Suggestion chip",
+  "category": "Actions",
+  "summary": "A brand-tinted chip for AI or quick actions.",
+  "status": "experimental",
+  "access": "free",
+  "discovery": {
+    "intents": [
+      "suggest a next action"
+    ],
+    "useFor": [
+      "AI suggestions",
+      "quick replies"
+    ],
+    "avoidFor": [
+      "filters"
+    ],
+    "keywords": [
+      "ai",
+      "suggestion",
+      "prompt",
+      "quick action"
+    ]
+  },
+  "composition": {},
+  "relations": [],
+  "accessibility": {
+    "requirements": [
+      "A real button with a text label."
+    ]
+  },
+  "guidance": {
+    "design": [
+      "Use blue 50 fill with a sparkle icon."
+    ],
+    "implementation": [
+      "Keep suggestions to three or fewer."
+    ],
+    "commonMistakes": [
+      "Long suggestion text."
+    ]
+  },
+  "exampleIds": []
+}

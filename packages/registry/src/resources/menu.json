@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "id": "menu",
+  "kind": "component",
+  "title": "Menu",
+  "category": "Overlays",
+  "summary": "A popover list of actions with icons, groups and a search field.",
+  "status": "experimental",
+  "access": "free",
+  "discovery": {
+    "intents": [
+      "show actions for an item"
+    ],
+    "useFor": [
+      "row actions",
+      "filters by field"
+    ],
+    "avoidFor": [
+      "navigation between pages"
+    ],
+    "keywords": [
+      "dropdown",
+      "context menu",
+      "actions"
+    ]
+  },
+  "composition": {},
+  "relations": [],
+  "accessibility": {
+    "requirements": [
+      "Follows the WAI-ARIA menu button pattern."
+    ],
+    "keyboard": [
+      "Arrow keys move, Enter activates, Esc closes."
+    ]
+  },
+  "guidance": {
+    "design": [
+      "Overlay shadow, 12 px radius, 34 px items."
+    ],
+    "implementation": [
+      "Separate destructive items."
+    ],
+    "commonMistakes": [
+      "Long menus without search."
+    ]
+  },
+  "exampleIds": []
+}

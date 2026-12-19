@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "id": "error-state",
+  "kind": "pattern",
+  "title": "Error state",
+  "category": "Loading and states",
+  "summary": "Failed load, 404 and no-access states with recovery actions.",
+  "status": "experimental",
+  "access": "free",
+  "discovery": {
+    "intents": [
+      "explain a failure and how to recover"
+    ],
+    "useFor": [
+      "failed data loads",
+      "missing pages"
+    ],
+    "avoidFor": [
+      "form validation (use field errors)"
+    ],
+    "keywords": [
+      "error",
+      "404",
+      "failed",
+      "permission"
+    ]
+  },
+  "composition": {},
+  "relations": [
+    {
+      "type": "alternative-to",
+      "target": "empty-state"
+    }
+  ],
+  "accessibility": {
+    "requirements": [
+      "Errors that replace content use role=\"alert\"."
+    ]
+  },
+  "guidance": {
+    "design": [
+      "Say what happened, that data is safe, and offer Try again."
+    ],
+    "implementation": [
+      "Keep the page shell around the error."
+    ],
+    "commonMistakes": [
+      "Blaming the user."
+    ]
+  },
+  "exampleIds": []
+}
