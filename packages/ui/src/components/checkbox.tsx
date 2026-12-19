@@ -2,6 +2,7 @@
 
 import { forwardRef, useCallback, useId, type InputHTMLAttributes, type ReactNode } from 'react'
 import { cx } from '../cx.js'
+import { describedBy } from '../field.js'
 
 export interface CheckboxProps extends Omit<InputHTMLAttributes<HTMLInputElement>, 'type'> {
   /** Visible label. Clicking it toggles the box. */
@@ -17,7 +18,7 @@ export interface CheckboxProps extends Omit<InputHTMLAttributes<HTMLInputElement
 
 /** A native checkbox with a label and optional description. */
 export const Checkbox = forwardRef<HTMLInputElement, CheckboxProps>(function Checkbox(
-  { label, description, indeterminate = false, id: providedId, className, ...props },
+  { label, description, indeterminate = false, id: providedId, className, 'aria-describedby': ariaDescribedBy, ...props },
   forwardedRef,
 ) {
   const generated = useId()
@@ -29,7 +30,7 @@ export const Checkbox = forwardRef<HTMLInputElement, CheckboxProps>(function Che
   }, [forwardedRef, indeterminate])
   return (
     <div className={cx('li-check', className)}>
-      <input ref={ref} id={id} type="checkbox" className="li-checkbox" aria-describedby={description ? `${id}-description` : undefined} {...props} />
+      <input ref={ref} id={id} type="checkbox" className="li-checkbox" {...props} aria-describedby={describedBy(description ? `${id}-description` : undefined, ariaDescribedBy)} />
       <div className="li-check-text">
         <label htmlFor={id}>{label}</label>
         {description ? <p id={`${id}-description`} className="li-field-description">{description}</p> : null}

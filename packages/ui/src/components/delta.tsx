@@ -28,9 +28,11 @@ export const Delta = forwardRef<HTMLSpanElement, DeltaProps>(function Delta(
   { value, unit = '', decimals = 1, lowerIsBetter = false, comparison, className, ...props },
   ref,
 ) {
-  const direction = value > 0 ? 'up' : value < 0 ? 'down' : 'flat'
-  const tone = direction === 'flat' ? 'neutral' : (direction === 'up') !== lowerIsBetter ? 'positive' : 'negative'
   const magnitude = Math.abs(value).toFixed(decimals)
+  // Use the rounded value so a change too small to show reads "No change", not "+0.0".
+  const rounded = Number(magnitude) === 0 ? 0 : value
+  const direction = rounded > 0 ? 'up' : rounded < 0 ? 'down' : 'flat'
+  const tone = direction === 'flat' ? 'neutral' : (direction === 'up') !== lowerIsBetter ? 'positive' : 'negative'
   const text = direction === 'flat' ? 'No change' : `${direction === 'up' ? '+' : '\u2212'}${magnitude}${unit}`
   return (
     <span ref={ref} className={cx('li-delta', className)} data-tone={tone} data-direction={direction} {...props}>

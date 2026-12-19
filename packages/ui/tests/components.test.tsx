@@ -64,6 +64,40 @@ describe('Delta', () => {
   })
 })
 
+describe('Delta rounding', () => {
+  it('reads "No change" when the value rounds to zero', () => {
+    const markup = html(<Delta value={0.04} unit="%" />)
+    expect(markup).toContain('No change')
+    expect(markup).toContain('data-tone="neutral"')
+    expect(markup).not.toContain('Up ')
+  })
+})
+
+describe('ProgressBar bounds', () => {
+  it('clamps the reported value to the range', () => {
+    const markup = html(<ProgressBar label="Budget" value={140} max={100} />)
+    expect(markup).toContain('aria-valuenow="100"')
+    expect(markup).toContain('width:100%')
+  })
+
+  it('falls back to 100 when max is not positive', () => {
+    expect(html(<ProgressBar label="Budget" value={5} max={0} />)).not.toContain('NaN')
+  })
+})
+
+describe('aria-describedby merging', () => {
+  it('keeps the error link when a caller adds its own description id', () => {
+    const field = html(<TextField label="Email" id="email" error="Enter an email" aria-describedby="hint" />)
+    expect(field).toContain('aria-describedby="email-error hint"')
+    const area = html(<Textarea label="Bio" id="bio" description="Short" aria-describedby="hint" />)
+    expect(area).toContain('aria-describedby="bio-description hint"')
+    const box = html(<Checkbox label="Agree" id="agree" description="Required" aria-describedby="hint" />)
+    expect(box).toContain('aria-describedby="agree-description hint"')
+    const toggle = html(<Switch label="Alerts" id="alerts" description="Email me" aria-describedby="hint" />)
+    expect(toggle).toContain('aria-describedby="alerts-description hint"')
+  })
+})
+
 describe('Avatar', () => {
   it('derives initials and exposes the name', () => {
     expect(initialsFor('Maria  Bell')).toBe('MB')

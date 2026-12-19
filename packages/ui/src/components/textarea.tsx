@@ -20,7 +20,7 @@ export interface TextareaProps extends TextareaHTMLAttributes<HTMLTextAreaElemen
 
 /** A labelled multi-line input with an optional character counter. */
 export const Textarea = forwardRef<HTMLTextAreaElement, TextareaProps>(function Textarea(
-  { label, description, error, showCount = true, maxLength, required, id: providedId, className, value, defaultValue, onChange, rows = 4, ...props },
+  { label, description, error, showCount = true, maxLength, required, id: providedId, 'aria-describedby': ariaDescribedBy, className, value, defaultValue, onChange, rows = 4, ...props },
   ref,
 ) {
   const generated = useId()
@@ -48,10 +48,10 @@ export const Textarea = forwardRef<HTMLTextAreaElement, TextareaProps>(function 
         value={value}
         defaultValue={defaultValue}
         onChange={handleChange}
-        aria-invalid={error ? true : undefined}
-        aria-describedby={describedBy(error ? `${id}-error` : description ? `${id}-description` : undefined, counting && `${id}-count`)}
-        data-invalid={error ? true : undefined}
         {...props}
+        aria-invalid={error ? true : undefined}
+        aria-describedby={describedBy(error ? `${id}-error` : description ? `${id}-description` : undefined, counting && `${id}-count`, ariaDescribedBy)}
+        data-invalid={error ? true : undefined}
       />
       <div className="li-field-footer">
         <FieldText id={id} error={error} description={description} />

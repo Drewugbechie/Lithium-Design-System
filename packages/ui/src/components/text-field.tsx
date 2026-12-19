@@ -29,7 +29,7 @@ export interface TextFieldProps extends Omit<InputHTMLAttributes<HTMLInputElemen
 
 /** A labelled single-line text input with description, error and inline adornments. */
 export const TextField = forwardRef<HTMLInputElement, TextFieldProps>(function TextField(
-  { label, description, error, leading, trailing, appearance = 'default', hideLabel = false, required, id: providedId, className, ...props },
+  { label, description, error, leading, trailing, appearance = 'default', hideLabel = false, required, id: providedId, 'aria-describedby': ariaDescribedBy, className, ...props },
   ref,
 ) {
   const generated = useId()
@@ -46,9 +46,9 @@ export const TextField = forwardRef<HTMLInputElement, TextFieldProps>(function T
           ref={ref}
           id={id}
           required={required}
-          aria-invalid={error ? true : undefined}
-          aria-describedby={describedBy(error ? `${id}-error` : description ? `${id}-description` : undefined)}
           {...props}
+          aria-invalid={error ? true : undefined}
+          aria-describedby={describedBy(error ? `${id}-error` : description ? `${id}-description` : undefined, ariaDescribedBy)}
         />
         {trailing ? <span className="li-input-adornment">{trailing}</span> : null}
       </div>

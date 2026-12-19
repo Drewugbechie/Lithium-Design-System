@@ -89,4 +89,10 @@ describe('published registry', () => {
   it('finds status components by intent', async () => {
     expect(searchResources(await load(), 'show payment status')[0]?.resource.id).toBe('status-chip')
   })
+
+  it('ignores filler words when ranking', async () => {
+    const registry = await load()
+    expect(searchResources(registry, 'a')).toEqual(searchResources(registry, ''))
+    expect(searchResources(registry, 'show an error to the user')[0]?.resource.id).toBe('error-state')
+  })
 })

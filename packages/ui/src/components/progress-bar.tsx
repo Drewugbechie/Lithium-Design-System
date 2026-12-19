@@ -26,7 +26,9 @@ export const ProgressBar = forwardRef<HTMLDivElement, ProgressBarProps>(function
   ref,
 ) {
   const labelId = useId()
-  const percent = value === undefined ? undefined : Math.min(100, Math.max(0, (value / max) * 100))
+  const safeMax = max > 0 ? max : 100
+  const clamped = value === undefined || Number.isNaN(value) ? undefined : Math.min(safeMax, Math.max(0, value))
+  const percent = clamped === undefined ? undefined : (clamped / safeMax) * 100
   const resolvedTone = tone === 'budget' ? ((percent ?? 0) >= 90 ? 'warning' : 'success') : tone
   const text = valueText ?? (percent === undefined ? undefined : `${Math.round(percent)}%`)
   return (
@@ -39,8 +41,8 @@ export const ProgressBar = forwardRef<HTMLDivElement, ProgressBarProps>(function
         role="progressbar"
         aria-labelledby={labelId}
         aria-valuemin={0}
-        aria-valuemax={max}
-        aria-valuenow={value}
+        aria-valuemax={safeMax}
+        aria-valuenow={clamped}
         aria-valuetext={text}
         className="li-progress-track"
         data-indeterminate={percent === undefined || undefined}
